@@ -1,13 +1,13 @@
 # crlf-X v3.0 "Payload Tsunami"
-![crlf-x preview](crlf-x-preview.jpg)
+![crlfx preview](crlfx preview.jpg)
 
 <p align="center">
-  <strong>Ultimate CRLF Injection Scanner – Cyberpunk Neon Edition</strong><br>
-  <em>"Every header is a weapon. Every injection is a wave." – Mr.X</em>
+  <strong>Ultimate CRLF Injection Scanner â€“ Cyberpunk Neon Edition</strong><br>
+  <em>"Every header is a weapon. Every injection is a wave." â€“ Mr.X</em>
 </p>
 
 ## Introduction
-crlf-X v3.0 is a high-performance CRLF (Carriage Return Line Feed) injection scanner designed for security researchers and bug bounty hunters. It injects specially crafted payloads into various parts of an HTTP request to detect vulnerabilities such as HTTP response splitting, header injection, cookie injection, and body splitting. With **100+ built-in payloads**, multi-vector injection, multi-threading, and optional HTTP/2 support, crlf-X runs smoothly on **Termux (Android)**, Linux, Windows, and Kali Linux—**no root required**.
+crlf-X v3.0 is a high-performance CRLF (Carriage Return Line Feed) injection scanner designed for security researchers and bug bounty hunters. It injects specially crafted payloads into various parts of an HTTP request to detect vulnerabilities such as HTTP response splitting, header injection, cookie injection, and body splitting. With **100+ built-in payloads**, multi-vector injection, multi-threading, and optional HTTP/2 support, crlf-X runs smoothly on **Termux (Android)**, Linux, Windows, and Kali Linuxâ€”**no root required**.
 
 ## Installation
 ```bash
@@ -24,16 +24,16 @@ $ python3 crlfx.py
 ```
 
 ## Features
-- **100+ Built-in Payloads** – Basic CRLF, Unicode overlong, double/triple encoding, tab/space/null byte bypass, and more.
-- **Multi-Vector Injection** – Query string, URL path, POST form/JSON body, HTTP headers (User-Agent, Referer, X-Forwarded-For, etc.), and cookies.
-- **Automatic Payload Variations** – Encoding mutations to bypass basic filters.
-- **Out-of-Band (OOB) Detection** – Verify blind CRLF using a callback domain (e.g., Burp Collaborator).
-- **Multi-Threaded Scanning** – Configurable threads and timeout.
-- **HTTP/2 Support** – Optional via the `httpx` library.
-- **Output Reports** – Save results in JSON or HTML format.
-- **Command-Line & Interactive Modes** – Use flags or an interactive menu.
-- **Cyberpunk UI** – Neon colors, loading animations, and full-width dividers.
-- **Termux Optimized** – Works flawlessly on Android without root.
+- **100+ Built-in Payloads** â€“ Basic CRLF, Unicode overlong, double/triple encoding, tab/space/null byte bypass, and more.
+- **Multi-Vector Injection** â€“ Query string, URL path, POST form/JSON body, HTTP headers (User-Agent, Referer, X-Forwarded-For, etc.), and cookies.
+- **Automatic Payload Variations** â€“ Encoding mutations to bypass basic filters.
+- **Out-of-Band (OOB) Detection** â€“ Verify blind CRLF using a callback domain (e.g., Burp Collaborator).
+- **Multi-Threaded Scanning** â€“ Configurable threads and timeout.
+- **HTTP/2 Support** â€“ Optional via the `httpx` library.
+- **Output Reports** â€“ Save results in JSON or HTML format.
+- **Command-Line & Interactive Modes** â€“ Use flags or an interactive menu.
+- **Cyberpunk UI** â€“ Neon colors, loading animations, and full-width dividers.
+- **Termux Optimized** â€“ Works flawlessly on Android without root.
 
 ## Menu Options (Interactive Mode)
 | #  | Option | Description |
@@ -104,8 +104,8 @@ python3 crlfx.py -f targets.txt -p my_payloads.txt
 2. **Run** `python3 crlfx.py` for interactive mode, or use command-line flags.
 3. **For interactive mode:** select an option, provide target(s), set threads/timeout, choose injection modes, and start scanning.
 4. **For command-line mode:** specify `-u` or `-f`, optionally add `-m`, `--oob-domain`, `--http2`, `-o`, etc.
-5. **Review results** – Vulnerable instances are displayed in green, with detailed findings.
-6. **Save reports** – Use `-o results.json` or `-o report.html` to export.
+5. **Review results** â€“ Vulnerable instances are displayed in green, with detailed findings.
+6. **Save reports** â€“ Use `-o results.json` or `-o report.html` to export.
 
 ## Observation
 This tool is intended for **educational and authorized security testing purposes only**. Unauthorized scanning of systems you do not own or have explicit permission to test is illegal. The author assumes no responsibility for misuse or damage caused by this tool.
