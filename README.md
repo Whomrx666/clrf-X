@@ -1,5 +1,5 @@
 # crlf-X v3.0 "Payload Tsunami"
-![crfx preview](clrf.jpg)
+![crfx preview](clrfx.jpg)
 
 <p align="center">
   <strong>Ultimate CRLF Injection Scanner – Cyberpunk Neon Edition</strong><br>
